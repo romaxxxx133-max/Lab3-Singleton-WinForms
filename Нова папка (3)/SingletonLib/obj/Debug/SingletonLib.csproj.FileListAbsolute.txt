@@ -1,0 +1,6 @@
+C:\Users\romax\source\repos\WindowsFormsApp2\SingletonLib\bin\Debug\SingletonLib.dll
+C:\Users\romax\source\repos\WindowsFormsApp2\SingletonLib\bin\Debug\SingletonLib.pdb
+C:\Users\romax\source\repos\WindowsFormsApp2\SingletonLib\obj\Debug\SingletonLib.csproj.AssemblyReference.cache
+C:\Users\romax\source\repos\WindowsFormsApp2\SingletonLib\obj\Debug\SingletonLib.csproj.CoreCompileInputs.cache
+C:\Users\romax\source\repos\WindowsFormsApp2\SingletonLib\obj\Debug\SingletonLib.dll
+C:\Users\romax\source\repos\WindowsFormsApp2\SingletonLib\obj\Debug\SingletonLib.pdb

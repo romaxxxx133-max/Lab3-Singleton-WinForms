@@ -1,0 +1,24 @@
+[2026-02-09 21:13:09] Form1: click
+[2026-02-09 21:13:09] DB QUERY: SELECT * FROM Users (Form1)
+[2026-02-09 21:13:09] DOC SAVED: C:\Users\romax\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\docs\form1.txt
+[2026-02-09 21:13:11] Form1: click
+[2026-02-09 21:13:11] DB QUERY: SELECT * FROM Users (Form1)
+[2026-02-09 21:13:11] DOC SAVED: C:\Users\romax\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\docs\form1.txt
+[2026-02-09 21:13:12] Form1: open Form2
+[2026-02-09 21:16:44] Form1: click
+[2026-02-09 21:16:44] DB QUERY: SELECT * FROM Users (Form1)
+[2026-02-09 21:16:44] DOC SAVED: C:\Users\romax\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\docs\form1.txt
+[2026-02-09 21:16:45] Form1: click
+[2026-02-09 21:16:45] DB QUERY: SELECT * FROM Users (Form1)
+[2026-02-09 21:16:45] DOC SAVED: C:\Users\romax\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\docs\form1.txt
+[2026-02-09 21:16:45] Form1: open Form2
+[2026-02-09 21:16:46] Form2: click
+[2026-02-09 21:16:46] DB QUERY: SELECT * FROM Orders (Form2)
+[2026-02-09 21:16:46] DOC SAVED: C:\Users\romax\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\docs\form2.txt
+[2026-02-09 21:19:39] Form1: click
+[2026-02-09 21:19:39] DB QUERY: SELECT * FROM Users (Form1)
+[2026-02-09 21:19:39] DOC SAVED: C:\Users\romax\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\docs\form1.txt
+[2026-02-09 21:19:40] Form1: open Form2
+[2026-02-09 21:19:40] Form2: click
+[2026-02-09 21:19:40] DB QUERY: SELECT * FROM Orders (Form2)
+[2026-02-09 21:19:40] DOC SAVED: C:\Users\romax\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\docs\form2.txt

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SingletonLib/SingletonLib.csproj" Id="2b1b6f2f-1852-43e9-a281-da71424228ac" />
+  <Project Path="WindowsFormsApp2/WindowsFormsApp2.csproj" Id="22b722fd-ba20-4a8d-8bac-0e563f7e12d7" />
+</Solution>
